@@ -63,64 +63,38 @@
 
 ## Overall Learning 
 
-> _This is a placeholder. Replace the text below with your personal learning summary._
-During this course, I learned the fundamentals of web development and project design.
-I gained hands-on experience with HTML, CSS, JavaScript and strengthened my skills in 
-problem-solving, teamwork, documentation, and delivering real-world project solutions.
+During my Embedded Systems and IoT internship at SureTrust, I gained strong foundational as well as practical knowledge in embedded system design and development. The learning journey started from the basics of Arduino Uno architecture and embedded C programming using the Arduino IDE, which helped me understand how microcontrollers interact with hardware at a fundamental level.
 
+As the internship progressed, I transitioned from high-level abstraction to bare-metal programming, where I learned how embedded systems work without relying on libraries. I was introduced to Real-Time Operating Systems (RTOS) concepts and implemented multitasking, scheduling, and inter-task communication using FreeRTOS, which enhanced my understanding of real-time system behavior.
+
+I also worked with ESP32 using ESP-IDF, gaining hands-on experience in professional embedded development workflows, memory management, and hardware abstraction layers. Additionally, I developed a solid understanding of core communication protocols such as SPI, UART, and I²C, and successfully integrated various sensors and peripherals using these protocols.
+
+Through practical labs and mini-projects, I strengthened my skills in hardware–software integration, debugging, and system-level thinking. This internship significantly improved my ability to design reliable embedded systems and prepared me to work on real-world IoT and embedded applications.
 
 <h2 style="color:#333;"> Projects Completed </h2>
 <div align="left" style="margin: 20px; font-size: 16px;">
 
-<p><strong><a href="#project1">Project 1:</a></strong> &lt;!-- Add project title → --&gt;</p>
+<p><strong><a href="#project1">Project 1:</a></strong> Guetsure Based Image Capturing </p>
 
-<p><strong><a href="#project2">Project 2:</a></strong> &lt;!-- Add project title → --&gt;</p>
-
-<p><strong><a href="#project3">Project 3:</a></strong> &lt;!-- Add project title → --&gt;</p>
-
-<p><em>(You can add more projects as needed)</em></p>
 
 </div>
 
 <!-- Project 1 -->
-<h3 id="project1">Project 1: <!-- Add Project Title --></h3>
+<h3 id="project1"> Guetsure Based Image Capturing </h3>
 <p>
-  This project involved designing and developing a basic functional module using the core concepts taught in the course.
-  It focused on understanding requirements, creating structured code, and implementing key features.
+This project is a gesture-controlled, touchless selfie capturing system designed using embedded systems and real-time image processing. It enables users to interact with a camera using hand gestures instead of physical buttons, providing a natural and contact-free user experience.
+
+The system continuously monitors gestures through a gesture sensor. Based on the detected gesture, users can switch image filters, capture photos, or trigger predefined actions. Captured images are processed in real time and securely uploaded to cloud storage, eliminating the need for local handling.
+
+This solution demonstrates the integration of hardware sensing, camera interfacing, image processing, and cloud connectivity, making it suitable for smart kiosks, assistive technologies, and IoT-based human–machine interaction systems.
 </p>
 <p>
-  <a href="<!-- Add link to full report -->" target="_blank"><strong>→ View Full Project Report</strong></a>
+  <a href="https://github.com/manikandan-17-creator/guesture-based-image-capturing.git" target="_blank"><strong>→ View Full Project Report</strong></a>
 </p>
 
-<!-- Project 2 -->
-<h3 id="project2">Project 2: <!-- Add Project Title --></h3>
-<p>
-  This project expanded on intermediate concepts and required integrating multiple components to build a more complete solution.
-  It enhanced understanding of UI/UX design, modular coding, and testing.
-</p>
-<p>
-  <a href="<!-- Add link to full report -->" target="_blank"><strong>→ View Full Project Report</strong></a>
-</p>
 
-<!-- Project 3 -->
-<h3 id="project3">Project 3: <!-- Add Project Title --></h3>
-<p>
-  The final project showcased the practical application of all concepts learned throughout the course.  
-  It required planning, building, optimizing, and documenting a complete real-world project.
-</p>
-<p>
-  <a href="<!-- Add link to full report -->" target="_blank"><strong>→ View Full Project Report</strong></a>
-</p>
 
 <hr style="height:1px; border-top:1px solid #ccc; width:80%;" />
-
-
-## **References**
-
-- [Wikipedia](https://wikipedia.com)
-<!--you can add refrences over here in same syntax as above -->
----
-
 
 ## **Learnings from LST and SST**
 
@@ -166,14 +140,12 @@ During my internship period, I participated in multiple community-oriented activ
 
 ### **Photos**
 
-<!-- add your photos below -->
-<!-- change url below with your image urls (inside  src='')-->
 
-- These are just placeholder (sample) images <!-- remove this line -->
+
 
 <div align="center">
-<img src="https://media.licdn.com/dms/image/v2/D561FAQEJNBia4UCa5w/feedshare-document-images_800/B56Zm5b6SJJkAg-/1/1759752731458?e=1766016000&v=beta&t=7GABy91-0FNbir386wPdJ-Grr385JzS3tR5LQIw1CWg" alt="Community Service Photo 1" width="30%">
-<img src="https://media.licdn.com/dms/image/v2/D561FAQEJNBia4UCa5w/feedshare-document-images_800/B56Zm5b6SJJkAg-/2/1759752731458?e=1766016000&v=beta&t=6RfJQWWqlQUPcCvDnQNW7kR6yf7w-wPDsIPxum409ck" alt="Community Service Photo 2" width="30%">
+<img src="https://visible-crimson-1iva9pr82d.edgeone.app/WhatsApp%20Image%202025-12-30%20at%2011.22.50%20PM%20(1).jpeg" width="30%">
+<img src="https://meaningful-olive-o2cu5lircd.edgeone.app/food%20donation.png" width="30%">
 <img src="https://media.licdn.com/dms/image/v2/D561FAQEJNBia4UCa5w/feedshare-document-images_800/B56Zm5b6SJJkAg-/3/1759752731458?e=1766016000&v=beta&t=yWaunKdRdLUKBLbmM3UjRYYz-_GSCfWEQ3_R7dW0xLM" alt="Community Service Photo 3" width="30%">
 </div>
 
@@ -196,4 +168,3 @@ The internship certificate serves as an official acknowledgment of the successfu
 <!-- you can add Acknowledgments over here in same syntax as below . eg trainer name , company name , role etc -->
 
 - [Prof. Radhakumari Challa](https://www.linkedin.com/in/prof-radhakumari-challa-a3850219b) , Executive Director and Founder - [SURE Trust](https://www.suretrustforruralyouth.com/)
-
